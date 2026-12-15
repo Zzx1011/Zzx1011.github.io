@@ -109,6 +109,7 @@
             {
                 title: "From Similarity to Vulnerability: Key Collision Attack on LLM Semantic Caching",
                 url: "https://arxiv.org/abs/2601.23088",
+                impact: { label: "OWASP GenAI LLM Top 10 2026 (LLM09)", url: "https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/" },
                 authors: "Zhixiang Zhang and Zesen Liu and Yuchong Xie and Quanfeng Huang and Dongdong She",
                 venue: "International Conference on Machine Learning (ICML)",
                 year: 2026,
@@ -232,6 +233,7 @@
                             </div>
                             <p class="pub-authors">${formatAuthors(pub.authors)}</p>
                             <p class="pub-venue"><i class="fas fa-book"></i>&nbsp;${pub.venue} <strong>${pub.year}</strong></p>
+                            ${pub.impact ? `<p style="margin:0.35rem 0 0; font-size:0.88rem; color:#4b5563; line-height:1.45;">Cited in <a href="${pub.impact.url}" style="text-decoration:underline; text-underline-offset:0.15em;" target="_blank" rel="noopener noreferrer">${pub.impact.label}</a></p>` : ""}
                         </div>
                     `;
                     container.appendChild(item);
