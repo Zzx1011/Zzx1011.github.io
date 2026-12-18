@@ -171,18 +171,20 @@
                 num_citations: 0
             },
             {
-                title: "Similarity Is Not Validity: Defending LLM Semantic Caches Against Poisoning",
+                title: "Recovering What Embeddings Lose: Detecting Cache Poisoning in LLM Semantic Caches",
                 url: "https://arxiv.org/abs/2609.35908",
                 authors: "Zihan Zhang and Shuangjie Yao and Zesen Liu and Zhixiang Zhang and Wai Ip Lai and Dung Hiu Hilton Yeung and Chun Kit Zhang and Fuchen Ma and Yuanyuan Yuan and Yu Jiang and Dongdong She",
-                venue: "arXiv preprint arXiv:2609.35908",
-                year: 2026,
-                num_citations: 0
+                venue: "International Conference on Learning Representations (ICLR)",
+                year: 2027,
+                num_citations: 0,
+                status: "Accepted"
             },
             {
                 title: "Compositional Safety Failures in Harness Evolution: Identification and Runtime Monitoring",
                 url: "https://arxiv.org/abs/2609.33123",
                 authors: "Zhixiang Zhang and Zesen Liu and Wai Ip Lai and Hongxu Chen and Dongdong She",
-                venue: "Trust4RSI-Agent Workshop at AAAI",
+                venue: "International Conference on Learning Representations (ICLR)",
+                workshop: "Trust4RSI-Agent Workshop at AAAI 2027",
                 year: 2027,
                 num_citations: 0,
                 status: "Accepted"
@@ -232,7 +234,7 @@
                                 ${statusMarkup}
                             </div>
                             <p class="pub-authors">${formatAuthors(pub.authors)}</p>
-                            <p class="pub-venue"><i class="fas fa-book"></i>&nbsp;${pub.venue} <strong>${pub.year}</strong></p>
+                            <p class="pub-venue"><i class="fas fa-book"></i>&nbsp;${pub.venue} <strong>${pub.year}</strong>${pub.workshop ? ` · ${pub.workshop}` : ""}</p>
                             ${pub.impact ? `<p style="margin:0.35rem 0 0; font-size:0.88rem; color:#4b5563; line-height:1.45;">Cited in <a href="${pub.impact.url}" style="text-decoration:underline; text-underline-offset:0.15em;" target="_blank" rel="noopener noreferrer">${pub.impact.label}</a></p>` : ""}
                         </div>
                     `;
